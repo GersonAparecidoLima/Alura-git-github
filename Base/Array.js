@@ -1,7 +1,7 @@
 
 	const pessoa =["Gerson","Aparecido",30,"Professor"];
 	document.getElementById("demo").innerHTML = pessoa;
-	//document.getElementById("demo2").innerHTML = pessoa.join(" - ");
+	//=> document.getElementById("demo2").innerHTML = pessoa.join(" - ");
 	
 	//remove ultimo elemento
 	pessoa.pop();
